@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" fill="#000000"></rect>
+
+  <!-- Stepped power-of-two block -->
+  <path d="
+      M20 20 H80 V35 H35 V80 H20 Z
+    " fill="#ff2f92"></path>
+</svg>
